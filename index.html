@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zhupen minigames</title>
+  <link rel="icon" href="img/logo.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&family=Nunito:wght@400;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="#games"><img src="img/logo.png" alt="Логотип: кот Жупен"><span>Zhupen minigames</span></a>
+    <nav aria-label="Главное меню">
+      <a href="#games">Мини-игры</a>
+      <a href="#gallery">Галерея</a>
+      <a href="#about">О проекте</a>
+    </nav>
+  </header>
+  <main>
+    <section id="games" class="page">
+      <h1>Выбери игру</h1>
+      <div class="cards">
+        <article class="card"><div class="pic"><img src="img/card-run.jpg" alt=""></div><h2>Кото-бег</h2><p>Прыгай через кактусы. Пробел, ↑ или нажатие.</p><button type="button" class="btn" data-game="run">Играть</button></article>
+        <article class="card"><div class="pic"><img src="img/card-jump.jpg" alt=""></div><h2>Кото-прыжок</h2><p>Лезь вверх по платформам. Стрелки или нажатие слева и справа.</p><button type="button" class="btn" data-game="jump">Играть</button></article>
+        <article class="card"><div class="pic"><span>🐟 🥒</span></div><h2>Рыбный дождь</h2><p>Лови рыбу, избегай огурцов. Стрелки, мышь или палец.</p><button type="button" class="btn" data-game="fish">Играть</button></article>
+        <article class="card"><div class="pic"><span>🃏 🐈</span></div><h2>Найди пару</h2><p>Открывай карточки и ищи одинаковые фото Жупена.</p><button type="button" class="btn" data-game="memory">Играть</button></article>
+      </div>
+      <section id="stage" aria-live="polite" hidden>
+        <div class="bar">
+          <h2 id="gameName"></h2>
+          <p id="score"></p>
+          <button type="button" class="btn" id="restart">Заново</button>
+          <button type="button" class="btn ghost" id="close">Закрыть</button>
+        </div>
+        <canvas id="canvas" width="600" height="400">Ваш браузер не поддерживает canvas.</canvas>
+        <div id="memory" hidden></div>
+      </section>
+    </section>
+    <section id="gallery" class="page">
+      <h1>Галерея Жупена</h1>
+      <p class="lead">Нажми на фото, чтобы рассмотреть поближе.</p>
+      <div class="wall">
+        <figure class="photo"><button type="button"><img src="img/cat0.jpg" alt="Кот Жупен: суровый взгляд" loading="lazy"></button><figcaption>🐾 Суровый взгляд</figcaption></figure>
+        <figure class="photo"><button type="button"><img src="img/cat1.jpg" alt="Кот Жупен: точу когти" loading="lazy"></button><figcaption>🐾 Точу когти</figcaption></figure>
+        <figure class="photo"><button type="button"><img src="img/cat2.jpg" alt="Кот Жупен: когда в пубг" loading="lazy"></button><figcaption>🐾 когда в пубг</figcaption></figure>
+        <figure class="photo"><button type="button"><img src="img/cat3.jpg" alt="Кот Жупен: сиеста" loading="lazy"></button><figcaption>🐾 сиеста</figcaption></figure>
+        <figure class="photo"><button type="button"><img src="img/cat4.jpg" alt="Кот Жупен: Креветка" loading="lazy"></button><figcaption>🐾Креветка</figcaption></figure>
+        <figure class="photo"><button type="button"><img src="img/cat5.jpg" alt="Кот Жупен: не мешать" loading="lazy"></button><figcaption>🐾 Не мешать</figcaption></figure>
+        <figure class="photo"><button type="button"><img src="img/cat6.jpg" alt="Кот Жупен: новая шапочка" loading="lazy"></button><figcaption>🐾 Новая шапочка</figcaption></figure>
+        <figure class="photo"><button type="button"><img src="img/cat7.jpg" alt="Кот Жупен: позирую" loading="lazy"></button><figcaption>🐾 Позирую</figcaption></figure>
+        <figure class="photo"><button type="button"><img src="img/cat8.jpg" alt="Кот Жупен: выхожу в свет" loading="lazy"></button><figcaption>🐾 Выхожу в свет</figcaption></figure>
+        <figure class="photo"><button type="button"><img src="img/cat9.jpg" alt="Кот Жупен: босс цветочек" loading="lazy"></button><figcaption>🐾 Босс цветочек</figcaption></figure>
+      </div>
+      <dialog id="viewer"><img alt=""><form method="dialog"><button class="btn">Закрыть</button></form></dialog>
+    </section>
+    <section id="about" class="page">
+      <h1>О проекте</h1>
+      <article class="about">
+        <img src="img/cat9.jpg" alt="Кот Жупен в зелёной шапочке">
+        <div>
+          <p>Zhupen minigames — сайт с маленькими играми, где главный герой — кот.</p>
+          <p>Разработчик: <strong>Жупен Жупенович</strong>.</p>
+          <p>Сайт ещё в разработке. Это <strong>первая версия</strong>.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+  <footer><p>© 2026 Zhupen minigames. Версия 1.0 🐾</p></footer>
+  <script src="script.js"></script>
+  <script src="games.js"></script>
+</body>
+</html>
